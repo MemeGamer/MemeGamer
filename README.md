@@ -30,6 +30,15 @@ I build immersive apps for headsets and the browser in Unity and WebXR. I also m
       <br><br><code>Python</code> <code>GitHub Actions</code> <code>Pixel art</code> <code>Pillow</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MemeGamer/orbit-bake"><img src="assets/orbit-bake-street.jpg" alt="A rain-soaked cobblestone street with puddles, gas lamps, autumn leaves and brick townhouses under an overcast sky" width="100%"></a>
+      <h3><a href="https://github.com/MemeGamer/orbit-bake">Orbit Bake</a></h3>
+      A Blender extension that bakes a mesh from every side, including the surfaces the camera never sees. It exports relightable colour, normal, roughness and metallic maps, or renders a camera still, with optional neural refinement applied only where a camera has a clear view. <a href="https://memegamer.github.io/orbit-bake/">Try the before-and-after slider</a>.
+      <br><br><code>Python</code> <code>Blender</code> <code>Cycles</code> <code>Neural rendering</code>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Stack
